@@ -1,0 +1,222 @@
+{
+ "kpis": [
+  {
+   "contacts": 45211,
+   "conv_pct": 11.7,
+   "avg_balance": 1362.0,
+   "avg_calls": 2.8
+  }
+ ],
+ "by_job": [
+  {
+   "label": "student",
+   "n": 938,
+   "rate": 28.7
+  },
+  {
+   "label": "retired",
+   "n": 2264,
+   "rate": 22.8
+  },
+  {
+   "label": "unemployed",
+   "n": 1303,
+   "rate": 15.5
+  },
+  {
+   "label": "management",
+   "n": 9458,
+   "rate": 13.8
+  },
+  {
+   "label": "admin.",
+   "n": 5171,
+   "rate": 12.2
+  },
+  {
+   "label": "unknown",
+   "n": 288,
+   "rate": 11.8
+  },
+  {
+   "label": "self-employed",
+   "n": 1579,
+   "rate": 11.8
+  },
+  {
+   "label": "technician",
+   "n": 7597,
+   "rate": 11.1
+  },
+  {
+   "label": "services",
+   "n": 4154,
+   "rate": 8.9
+  },
+  {
+   "label": "housemaid",
+   "n": 1240,
+   "rate": 8.8
+  },
+  {
+   "label": "entrepreneur",
+   "n": 1487,
+   "rate": 8.3
+  },
+  {
+   "label": "blue-collar",
+   "n": 9732,
+   "rate": 7.3
+  }
+ ],
+ "by_month": [
+  {
+   "label": "jan",
+   "n": 1403,
+   "rate": 10.1
+  },
+  {
+   "label": "feb",
+   "n": 2649,
+   "rate": 16.6
+  },
+  {
+   "label": "mar",
+   "n": 477,
+   "rate": 52.0
+  },
+  {
+   "label": "apr",
+   "n": 2932,
+   "rate": 19.7
+  },
+  {
+   "label": "may",
+   "n": 13766,
+   "rate": 6.7
+  },
+  {
+   "label": "jun",
+   "n": 5341,
+   "rate": 10.2
+  },
+  {
+   "label": "jul",
+   "n": 6895,
+   "rate": 9.1
+  },
+  {
+   "label": "aug",
+   "n": 6247,
+   "rate": 11.0
+  },
+  {
+   "label": "sep",
+   "n": 579,
+   "rate": 46.5
+  },
+  {
+   "label": "oct",
+   "n": 738,
+   "rate": 43.8
+  },
+  {
+   "label": "nov",
+   "n": 3970,
+   "rate": 10.2
+  },
+  {
+   "label": "dec",
+   "n": 214,
+   "rate": 46.7
+  }
+ ],
+ "by_contact": [
+  {
+   "label": "cellular",
+   "n": 29285,
+   "rate": 14.9
+  },
+  {
+   "label": "telephone",
+   "n": 2906,
+   "rate": 13.4
+  },
+  {
+   "label": "unknown",
+   "n": 13020,
+   "rate": 4.1
+  }
+ ],
+ "by_age": [
+  {
+   "label": "1: Under 30",
+   "n": 5273,
+   "rate": 17.6
+  },
+  {
+   "label": "2: 30-39",
+   "n": 18089,
+   "rate": 10.6
+  },
+  {
+   "label": "3: 40-49",
+   "n": 11655,
+   "rate": 9.1
+  },
+  {
+   "label": "4: 50-59",
+   "n": 8410,
+   "rate": 9.3
+  },
+  {
+   "label": "5: 60+",
+   "n": 1784,
+   "rate": 33.6
+  }
+ ],
+ "by_poutcome": [
+  {
+   "label": "success",
+   "n": 1511,
+   "rate": 64.7
+  },
+  {
+   "label": "other",
+   "n": 1840,
+   "rate": 16.7
+  },
+  {
+   "label": "failure",
+   "n": 4901,
+   "rate": 12.6
+  },
+  {
+   "label": "unknown",
+   "n": 36959,
+   "rate": 9.2
+  }
+ ],
+ "by_balance": [
+  {
+   "label": "1: Negative",
+   "n": 3766,
+   "rate": 5.6
+  },
+  {
+   "label": "2: 0-499",
+   "n": 19871,
+   "rate": 9.9
+  },
+  {
+   "label": "3: 500-1999",
+   "n": 13068,
+   "rate": 13.0
+  },
+  {
+   "label": "4: 2000+",
+   "n": 8506,
+   "rate": 16.6
+  }
+ ]
+}
